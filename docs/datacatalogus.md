@@ -20,7 +20,7 @@ Er zijn **twee invoerpaden** met elk een eigen uitvoermap:
   ([`ontwerp-preprocessing-minuut.md`](../ontwerp-preprocessing-minuut.md) §1, §2).
 
 Alle kolomnamen volgen de conventie
-[`physiquant__unit`](https://github.com/energietransitie/physiquant__unit): de eenheid staat na de
+[`physiquant__unit`](https://github.com/henriterhofte/physiquant__unit): de eenheid staat na de
 dubbele underscore, `_cum` markeert een meterstand op een moment, `__0` een dimensieloze fractie en
 `__str`/`__cat`/`__bool` een niet-fysisch type ([`docs/variable-dictionary.md`](variable-dictionary.md),
 inleiding en "measurements").
