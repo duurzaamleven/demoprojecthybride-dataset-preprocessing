@@ -25,7 +25,7 @@ anders wordt een oude cache stilzwijgend hergebruikt.
 2. **`physiquant__unit`-naamgeving.** De eenheid staat in de naam na een dubbele underscore
    (`g_gebruik__W`, `temp_aanvoer__degC`). `_cum` betekent een meterstand op een moment; zonder
    `_cum` is het een gemiddelde over het interval. Conventie:
-   <https://github.com/energietransitie/physiquant__unit>.
+   <https://github.com/henriterhofte/physiquant__unit>.
 3. **Deze repo staat op zichzelf.** Hij kan publiek worden en moet bruikbaar zijn voor iedereen die
    met deze dataset werkt. Verwijs dus **niet** naar de afnemende repo van Kenniscentrum Duurzaam Leven, niet bij
    naam en niet met een link — schrijf "de afnemende repo" of "de afnemende simulatie". Een

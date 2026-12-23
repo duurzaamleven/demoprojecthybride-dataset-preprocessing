@@ -1,7 +1,7 @@
 # Variabelenwoordenboek: ruw → gestandaardiseerd
 
 Van de kolomnamen van de Smart Energy Foundation naar de
-[`physiquant__unit`](https://github.com/energietransitie/physiquant__unit)-conventie, zoals ook de
+[`physiquant__unit`](https://github.com/henriterhofte/physiquant__unit)-conventie, zoals ook de
 afnemende repo die gebruikt. **Waar de grootheid dezelfde is als in de Installatiemonitor 3.0, is de
 naam ook dezelfde** — dat is het hele punt: een analyse die op IM3 draait moet met minimale
 wijziging op DPH draaien.
